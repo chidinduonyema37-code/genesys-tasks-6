@@ -1,0 +1,31 @@
+/* Basic styling - no frameworks */
+
+body {
+  font-family: poppins, Arial, sans-serif;
+  background-color:rgb(253, 248, 239);
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background: #ffffff;
+  padding: 40px 50px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(27, 17, 17, 0.1);
+}
+
+h1 {
+  color: #326ca6;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #294052;
+}
